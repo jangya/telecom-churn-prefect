@@ -1,0 +1,32 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "{PREFECT_API_URL}/flow_runs/count",
+    "headers": {
+      "Authorization": "Bearer pnu_xb...fNYO"
+    },
+    "body": {
+      "deployments": {
+        "id": {
+          "any_": [
+            "39f05648-bb74-40dc-938b-c039c0c7cf81"
+          ]
+        }
+      },
+      "flow_runs": {
+        "state": {
+          "type": {
+            "any_": [
+              "RUNNING"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "elapsed_ms": 510,
+    "body": 0
+  }
+}

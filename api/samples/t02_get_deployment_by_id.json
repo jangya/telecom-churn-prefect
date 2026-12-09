@@ -1,0 +1,116 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "{PREFECT_API_URL}/deployments/39f05648-bb74-40dc-938b-c039c0c7cf81",
+    "headers": {
+      "Authorization": "Bearer pnu_xb...fNYO"
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "elapsed_ms": 434,
+    "body": {
+      "id": "39f05648-bb74-40dc-938b-c039c0c7cf81",
+      "created": "2026-12-09T08:39:39.747314Z",
+      "updated": "2026-12-09T09:11:21.865723Z",
+      "infra_overrides": {},
+      "name": "churn-every-2-min",
+      "version_id": "06b1913c-bbe1-7bba-8000-644698ec478e",
+      "version": "1.0.0",
+      "version_info": {
+        "type": "prefect:simple",
+        "version": "1.0.0"
+      },
+      "branch": null,
+      "root": null,
+      "base": null,
+      "description": "Runs ingestion, pre-processing, EDA and churn model training every 2 minutes.",
+      "flow_id": "55eaf505-672e-44ac-9774-535f2380178f",
+      "schedule": {
+        "cron": "*/2 * * * *",
+        "timezone": null,
+        "day_or": true
+      },
+      "is_schedule_active": true,
+      "paused": false,
+      "disabled": false,
+      "pending_claim": null,
+      "schedules": [
+        {
+          "id": "605fcaf3-c871-41eb-bf6c-99a4099137f6",
+          "created": "2026-12-09T08:39:39.797669Z",
+          "updated": "2026-12-09T09:09:56.224415Z",
+          "deployment_id": "39f05648-bb74-40dc-938b-c039c0c7cf81",
+          "schedule": {
+            "cron": "*/2 * * * *",
+            "timezone": null,
+            "day_or": true
+          },
+          "active": true,
+          "last_scheduled_at": "2026-12-09T09:09:56.291351Z",
+          "soonest_scheduled_run": "2026-12-09T09:10:00Z",
+          "latest_scheduled_run": "2026-12-09T11:10:00Z",
+          "max_active_runs": null,
+          "max_scheduled_runs": null,
+          "catchup": false,
+          "parameters": {},
+          "slug": null
+        }
+      ],
+      "concurrency_limit": null,
+      "global_concurrency_limit": null,
+      "concurrency_options": null,
+      "job_variables": {},
+      "parameters": {},
+      "tags": [
+        "telecom",
+        "churn",
+        "dataops",
+        "assignment-1"
+      ],
+      "labels": {
+        "prefect.flow.id": "55eaf505-672e-44ac-9774-535f2380178f"
+      },
+      "work_queue_name": null,
+      "work_queue_id": null,
+      "last_polled": "2026-12-09T09:10:21.807735Z",
+      "parameter_openapi_schema": {
+        "type": "object",
+        "title": "Parameters",
+        "properties": {
+          "source_url": {
+            "type": "string",
+            "title": "source_url",
+            "default": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
+            "position": 0
+          },
+          "train_model": {
+            "type": "boolean",
+            "title": "train_model",
+            "default": true,
+            "position": 1
+          }
+        }
+      },
+      "path": ".",
+      "pull_steps": [],
+      "entrypoint": "flows/churn_flow.py:churn_pipeline",
+      "manifest_path": null,
+      "storage_document_id": null,
+      "infrastructure_document_id": null,
+      "created_by": {
+        "id": "dbae8e4c-9a2e-430a-9a7f-b867136f8d10",
+        "type": "USER",
+        "display_value": "alpha3-xculoc"
+      },
+      "updated_by": {
+        "id": "dbae8e4c-9a2e-430a-9a7f-b867136f8d10",
+        "type": "USER",
+        "display_value": "alpha3-xculoc"
+      },
+      "work_pool_name": null,
+      "status": "NOT_READY",
+      "enforce_parameter_schema": true
+    }
+  }
+}

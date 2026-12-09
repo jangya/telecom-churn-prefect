@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "{PREFECT_API_URL}/flows/55eaf505-672e-44ac-9774-535f2380178f",
+    "headers": {
+      "Authorization": "Bearer pnu_xb...fNYO"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 418,
+    "body": {
+      "detail": "Invalid authentication credentials"
+    }
+  }
+}

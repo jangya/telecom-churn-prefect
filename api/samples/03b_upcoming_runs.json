@@ -1,0 +1,314 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "{PREFECT_API_URL}/flow_runs/filter",
+    "headers": {
+      "Authorization": "Bearer pnu_xb...fNYO"
+    },
+    "body": {
+      "deployments": {
+        "id": {
+          "any_": [
+            "39f05648-bb74-40dc-938b-c039c0c7cf81"
+          ]
+        }
+      },
+      "flow_runs": {
+        "state": {
+          "type": {
+            "any_": [
+              "SCHEDULED"
+            ]
+          }
+        }
+      },
+      "sort": "EXPECTED_START_TIME_ASC",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "elapsed_ms": 510,
+    "body": [
+      {
+        "id": "06b191ba-0b91-7f1d-8000-ad65026ac2e7",
+        "created": "2026-12-09T09:13:04.810664Z",
+        "updated": "2026-12-09T09:13:04.810668Z",
+        "name": "glossy-koel",
+        "flow_id": "55eaf505-672e-44ac-9774-535f2380178f",
+        "flow_name": "telecom-churn-pipeline",
+        "flow_version": null,
+        "state_id": "06b191ba-0b92-708c-8000-6c8945ef807c",
+        "deployment_id": "39f05648-bb74-40dc-938b-c039c0c7cf81",
+        "deployment_version_id": "06b191ba-0886-736a-8000-700ffd44b4e9",
+        "deployment_version_info": {
+          "type": "prefect:simple",
+          "version": "1.0.0"
+        },
+        "deployment_version": "1.0.0",
+        "work_queue_id": null,
+        "work_queue_name": null,
+        "parameters": {},
+        "idempotency_key": "scheduled 39f05648-bb74-40dc-938b-c039c0c7cf81 8d75cda0-bea8-4283-b620-0cb732fd535e 2026-12-09 09:14:00+00:00",
+        "context": {},
+        "empirical_policy": {
+          "max_retries": 0,
+          "retry_delay_seconds": 0.0,
+          "retries": null,
+          "retry_delay": null,
+          "pause_keys": [],
+          "resuming": false,
+          "retry_type": null
+        },
+        "tags": [
+          "auto-scheduled",
+          "telecom",
+          "churn",
+          "dataops",
+          "assignment-1"
+        ],
+        "labels": {
+          "prefect.flow.id": "55eaf505-672e-44ac-9774-535f2380178f",
+          "prefect.deployment.id": "39f05648-bb74-40dc-938b-c039c0c7cf81"
+        },
+        "parent_task_run_id": null,
+        "state_type": "SCHEDULED",
+        "state_name": "Scheduled",
+        "run_count": 0,
+        "expected_start_time": "2026-12-09T09:14:00Z",
+        "next_scheduled_start_time": "2026-12-09T09:14:00Z",
+        "start_time": null,
+        "end_time": null,
+        "total_run_time": 0.0,
+        "estimated_run_time": 0.0,
+        "estimated_start_time_delta": 0.0,
+        "auto_scheduled": true,
+        "infrastructure_document_id": null,
+        "infrastructure_pid": null,
+        "created_by": {
+          "id": "8d75cda0-bea8-4283-b620-0cb732fd535e",
+          "type": "SCHEDULE",
+          "display_value": "_InternalCronSchedule"
+        },
+        "work_pool_id": null,
+        "work_pool_name": null,
+        "state": {
+          "id": "06b191ba-0b92-708c-8000-6c8945ef807c",
+          "type": "SCHEDULED",
+          "name": "Scheduled",
+          "timestamp": "2026-12-09T09:13:04.723212Z",
+          "message": "Flow run scheduled",
+          "data": null,
+          "state_details": {
+            "flow_run_id": null,
+            "task_run_id": null,
+            "child_flow_run_id": null,
+            "scheduled_time": "2026-12-09T09:14:00Z",
+            "cache_key": null,
+            "cache_expiration": null,
+            "deferred": null,
+            "untrackable_result": false,
+            "pause_timeout": null,
+            "pause_reschedule": false,
+            "pause_key": null,
+            "run_input_keyset": null,
+            "refresh_cache": null,
+            "retriable": null,
+            "transition_id": null,
+            "task_parameters_id": null,
+            "traceparent": null,
+            "deployment_concurrency_lease_id": null,
+            "failure_code": null
+          }
+        },
+        "job_variables": {}
+      },
+      {
+        "id": "06b191ba-0b92-7a96-8000-c14909b79bd2",
+        "created": "2026-12-09T09:13:04.810682Z",
+        "updated": "2026-12-09T09:13:04.810683Z",
+        "name": "fuzzy-chipmunk",
+        "flow_id": "55eaf505-672e-44ac-9774-535f2380178f",
+        "flow_name": "telecom-churn-pipeline",
+        "flow_version": null,
+        "state_id": "06b191ba-0b92-7b16-8000-ff2ccc8831a1",
+        "deployment_id": "39f05648-bb74-40dc-938b-c039c0c7cf81",
+        "deployment_version_id": "06b191ba-0886-736a-8000-700ffd44b4e9",
+        "deployment_version_info": {
+          "type": "prefect:simple",
+          "version": "1.0.0"
+        },
+        "deployment_version": "1.0.0",
+        "work_queue_id": null,
+        "work_queue_name": null,
+        "parameters": {},
+        "idempotency_key": "scheduled 39f05648-bb74-40dc-938b-c039c0c7cf81 8d75cda0-bea8-4283-b620-0cb732fd535e 2026-12-09 09:16:00+00:00",
+        "context": {},
+        "empirical_policy": {
+          "max_retries": 0,
+          "retry_delay_seconds": 0.0,
+          "retries": null,
+          "retry_delay": null,
+          "pause_keys": [],
+          "resuming": false,
+          "retry_type": null
+        },
+        "tags": [
+          "auto-scheduled",
+          "telecom",
+          "churn",
+          "dataops",
+          "assignment-1"
+        ],
+        "labels": {
+          "prefect.flow.id": "55eaf505-672e-44ac-9774-535f2380178f",
+          "prefect.deployment.id": "39f05648-bb74-40dc-938b-c039c0c7cf81"
+        },
+        "parent_task_run_id": null,
+        "state_type": "SCHEDULED",
+        "state_name": "Scheduled",
+        "run_count": 0,
+        "expected_start_time": "2026-12-09T09:16:00Z",
+        "next_scheduled_start_time": "2026-12-09T09:16:00Z",
+        "start_time": null,
+        "end_time": null,
+        "total_run_time": 0.0,
+        "estimated_run_time": 0.0,
+        "estimated_start_time_delta": 0.0,
+        "auto_scheduled": true,
+        "infrastructure_document_id": null,
+        "infrastructure_pid": null,
+        "created_by": {
+          "id": "8d75cda0-bea8-4283-b620-0cb732fd535e",
+          "type": "SCHEDULE",
+          "display_value": "_InternalCronSchedule"
+        },
+        "work_pool_id": null,
+        "work_pool_name": null,
+        "state": {
+          "id": "06b191ba-0b92-7b16-8000-ff2ccc8831a1",
+          "type": "SCHEDULED",
+          "name": "Scheduled",
+          "timestamp": "2026-12-09T09:13:04.723335Z",
+          "message": "Flow run scheduled",
+          "data": null,
+          "state_details": {
+            "flow_run_id": null,
+            "task_run_id": null,
+            "child_flow_run_id": null,
+            "scheduled_time": "2026-12-09T09:16:00Z",
+            "cache_key": null,
+            "cache_expiration": null,
+            "deferred": null,
+            "untrackable_result": false,
+            "pause_timeout": null,
+            "pause_reschedule": false,
+            "pause_key": null,
+            "run_input_keyset": null,
+            "refresh_cache": null,
+            "retriable": null,
+            "transition_id": null,
+            "task_parameters_id": null,
+            "traceparent": null,
+            "deployment_concurrency_lease_id": null,
+            "failure_code": null
+          }
+        },
+        "job_variables": {}
+      },
+      {
+        "id": "06b191ba-0b92-7ea4-8000-e7e2af6d1217",
+        "created": "2026-12-09T09:13:04.810698Z",
+        "updated": "2026-12-09T09:13:04.810699Z",
+        "name": "vermilion-cat",
+        "flow_id": "55eaf505-672e-44ac-9774-535f2380178f",
+        "flow_name": "telecom-churn-pipeline",
+        "flow_version": null,
+        "state_id": "06b191ba-0b92-7f00-8000-2bcd53351096",
+        "deployment_id": "39f05648-bb74-40dc-938b-c039c0c7cf81",
+        "deployment_version_id": "06b191ba-0886-736a-8000-700ffd44b4e9",
+        "deployment_version_info": {
+          "type": "prefect:simple",
+          "version": "1.0.0"
+        },
+        "deployment_version": "1.0.0",
+        "work_queue_id": null,
+        "work_queue_name": null,
+        "parameters": {},
+        "idempotency_key": "scheduled 39f05648-bb74-40dc-938b-c039c0c7cf81 8d75cda0-bea8-4283-b620-0cb732fd535e 2026-12-09 09:18:00+00:00",
+        "context": {},
+        "empirical_policy": {
+          "max_retries": 0,
+          "retry_delay_seconds": 0.0,
+          "retries": null,
+          "retry_delay": null,
+          "pause_keys": [],
+          "resuming": false,
+          "retry_type": null
+        },
+        "tags": [
+          "auto-scheduled",
+          "telecom",
+          "churn",
+          "dataops",
+          "assignment-1"
+        ],
+        "labels": {
+          "prefect.flow.id": "55eaf505-672e-44ac-9774-535f2380178f",
+          "prefect.deployment.id": "39f05648-bb74-40dc-938b-c039c0c7cf81"
+        },
+        "parent_task_run_id": null,
+        "state_type": "SCHEDULED",
+        "state_name": "Scheduled",
+        "run_count": 0,
+        "expected_start_time": "2026-12-09T09:18:00Z",
+        "next_scheduled_start_time": "2026-12-09T09:18:00Z",
+        "start_time": null,
+        "end_time": null,
+        "total_run_time": 0.0,
+        "estimated_run_time": 0.0,
+        "estimated_start_time_delta": 0.0,
+        "auto_scheduled": true,
+        "infrastructure_document_id": null,
+        "infrastructure_pid": null,
+        "created_by": {
+          "id": "8d75cda0-bea8-4283-b620-0cb732fd535e",
+          "type": "SCHEDULE",
+          "display_value": "_InternalCronSchedule"
+        },
+        "work_pool_id": null,
+        "work_pool_name": null,
+        "state": {
+          "id": "06b191ba-0b92-7f00-8000-2bcd53351096",
+          "type": "SCHEDULED",
+          "name": "Scheduled",
+          "timestamp": "2026-12-09T09:13:04.723391Z",
+          "message": "Flow run scheduled",
+          "data": null,
+          "state_details": {
+            "flow_run_id": null,
+            "task_run_id": null,
+            "child_flow_run_id": null,
+            "scheduled_time": "2026-12-09T09:18:00Z",
+            "cache_key": null,
+            "cache_expiration": null,
+            "deferred": null,
+            "untrackable_result": false,
+            "pause_timeout": null,
+            "pause_reschedule": false,
+            "pause_key": null,
+            "run_input_keyset": null,
+            "refresh_cache": null,
+            "retriable": null,
+            "transition_id": null,
+            "task_parameters_id": null,
+            "traceparent": null,
+            "deployment_concurrency_lease_id": null,
+            "failure_code": null
+          }
+        },
+        "job_variables": {}
+      }
+    ]
+  }
+}

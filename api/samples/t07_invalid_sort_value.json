@@ -1,0 +1,36 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "{PREFECT_API_URL}/flow_runs/filter",
+    "headers": {
+      "Authorization": "Bearer pnu_xb...fNYO"
+    },
+    "body": {
+      "sort": "INVALID_SORT"
+    }
+  },
+  "response": {
+    "status_code": 422,
+    "elapsed_ms": 428,
+    "body": {
+      "exception_message": "Invalid request received.",
+      "exception_detail": [
+        {
+          "type": "enum",
+          "loc": [
+            "body",
+            "sort"
+          ],
+          "msg": "Input should be 'ID_DESC', 'START_TIME_ASC', 'START_TIME_DESC', 'EXPECTED_START_TIME_ASC', 'EXPECTED_START_TIME_DESC', 'NAME_ASC', 'NAME_DESC', 'NEXT_SCHEDULED_START_TIME_ASC', 'END_TIME_DESC', 'DURATION_DESC' or 'LATENESS_DESC'",
+          "input": "INVALID_SORT",
+          "ctx": {
+            "expected": "'ID_DESC', 'START_TIME_ASC', 'START_TIME_DESC', 'EXPECTED_START_TIME_ASC', 'EXPECTED_START_TIME_DESC', 'NAME_ASC', 'NAME_DESC', 'NEXT_SCHEDULED_START_TIME_ASC', 'END_TIME_DESC', 'DURATION_DESC' or 'LATENESS_DESC'"
+          }
+        }
+      ],
+      "request_body": {
+        "sort": "INVALID_SORT"
+      }
+    }
+  }
+}

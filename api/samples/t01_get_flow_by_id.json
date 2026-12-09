@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "{PREFECT_API_URL}/flows/55eaf505-672e-44ac-9774-535f2380178f",
+    "headers": {
+      "Authorization": "Bearer pnu_xb...fNYO"
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "elapsed_ms": 437,
+    "body": {
+      "id": "55eaf505-672e-44ac-9774-535f2380178f",
+      "created": "2026-12-09T08:39:39.322128Z",
+      "updated": "2026-12-09T08:39:39.322133Z",
+      "name": "telecom-churn-pipeline",
+      "tags": [],
+      "labels": {},
+      "created_by": {
+        "id": "dbae8e4c-9a2e-430a-9a7f-b867136f8d10",
+        "type": "USER",
+        "display_value": "alpha3-xculoc"
+      },
+      "updated_by": null,
+      "archived": false,
+      "archived_at": null
+    }
+  }
+}

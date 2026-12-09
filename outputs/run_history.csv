@@ -1,0 +1,17 @@
+timestamp_utc,flow_run,duration_s,rows,missing_cells_before,missing_cells_after,best_model,test_roc_auc
+2026-12-09T08:40:15+00:00,notorious-sambar,13.14,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:42:14+00:00,augmented-boa,11.92,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:44:17+00:00,raspberry-termite,11.82,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:46:15+00:00,prudent-chamois,13.4,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:48:13+00:00,classy-vole,12.01,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:50:22+00:00,realistic-koel,12.57,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:52:14+00:00,calm-cougar,12.98,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:54:22+00:00,fearless-gaur,12.73,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:56:13+00:00,monumental-shrew,12.28,7043,11,0,gradient_boosting,0.8434
+2026-12-09T08:58:19+00:00,puzzling-ringtail,17.31,7043,11,0,gradient_boosting,0.8434
+2026-12-09T09:00:24+00:00,primitive-swift,13.8,7043,11,0,gradient_boosting,0.8434
+2026-12-09T09:02:19+00:00,convivial-coot,14.5,7043,11,0,gradient_boosting,0.8434
+2026-12-09T09:04:21+00:00,khaki-seagull,14.63,7043,11,0,gradient_boosting,0.8434
+2026-12-09T09:06:16+00:00,vengeful-sidewinder,13.11,7043,11,0,gradient_boosting,0.8434
+2026-12-09T09:08:17+00:00,fluorescent-horse,13.29,7043,11,0,gradient_boosting,0.8434
+2026-12-09T09:10:18+00:00,pumpkin-otter,13.14,7043,11,0,gradient_boosting,0.8434

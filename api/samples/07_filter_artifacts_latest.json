@@ -1,0 +1,136 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "{PREFECT_API_URL}/artifacts/latest/filter",
+    "headers": {
+      "Authorization": "Bearer pnu_xb...fNYO"
+    },
+    "body": {
+      "sort": "KEY_ASC",
+      "limit": 20
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "elapsed_ms": 447,
+    "body": [
+      {
+        "id": "6cb48202-a5c1-4aa4-a71e-7c8f31ccbfc7",
+        "created": "2026-12-09T08:40:09.012298Z",
+        "updated": "2026-12-09T09:10:11.019482Z",
+        "key": "churn-categorical-association",
+        "latest_id": "00e57adf-619c-41cd-825a-32ef56346584",
+        "type": "table",
+        "description": "Cramer's V of categorical features vs Churn",
+        "data": "[{\"feature\": \"Contract\", \"cramers_v\": 0.4101, \"chi2_p_value\": \"5.86e-258\"}, {\"feature\": \"tenure_group\", \"cramers_v\": 0.352, \"chi2_p_value\": \"1.53e-187\"}, {\"feature\": \"OnlineSecurity\", \"cramers_v\": 0.3474, \"chi2_p_value\": \"2.66e-185\"}, {\"feature\": \"TechSupport\", \"cramers_v\": 0.3429, \"chi2_p_value\": \"1.44e-180\"}, {\"feature\": \"InternetService\", \"cramers_v\": 0.3225, \"chi2_p_value\": \"9.57e-160\"}, {\"feature\": \"PaymentMethod\", \"cramers_v\": 0.3034, \"chi2_p_value\": \"3.68e-140\"}, {\"feature\": \"OnlineBackup\", \"cramers_v\": 0.2923, \"chi2_p_value\": \"2.08e-131\"}, {\"feature\": \"DeviceProtection\", \"cramers_v\": 0.2816, \"chi2_p_value\": \"5.51e-122\"}, {\"feature\": \"StreamingMovies\", \"cramers_v\": 0.231, \"chi2_p_value\": \"2.67e-82\"}, {\"feature\": \"StreamingTV\", \"cramers_v\": 0.2305, \"chi2_p_value\": \"5.53e-82\"}, {\"feature\": \"charges_band\", \"cramers_v\": 0.226, \"chi2_p_value\": \"1.14e-77\"}, {\"feature\": \"PaperlessBilling\", \"cramers_v\": 0.1915, \"chi2_p_value\": \"4.07e-58\"}, {\"feature\": \"Dependents\", \"cramers_v\": 0.1639, \"chi2_p_value\": \"4.92e-43\"}, {\"feature\": \"SeniorCitizen\", \"cramers_v\": 0.1505, \"chi2_p_value\": \"1.51e-36\"}, {\"feature\": \"Partner\", \"cramers_v\": 0.1501, \"chi2_p_value\": \"2.14e-36\"}, {\"feature\": \"MultipleLines\", \"cramers_v\": 0.0401, \"chi2_p_value\": \"3.46e-03\"}, {\"feature\": \"PhoneService\", \"cramers_v\": 0.0114, \"chi2_p_value\": \"3.39e-01\"}, {\"feature\": \"gender\", \"cramers_v\": 0.0083, \"chi2_p_value\": \"4.87e-01\"}]",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-3796-7e85-8eb2-c246ea8b6d58"
+      },
+      {
+        "id": "9d657d03-7150-4698-8ad9-060ac9f895c2",
+        "created": "2026-12-09T08:40:08.529240Z",
+        "updated": "2026-12-09T09:10:10.625399Z",
+        "key": "churn-correlation-with-target",
+        "latest_id": "1ba32237-228e-40ce-baf6-0ffc153db0fe",
+        "type": "table",
+        "description": "Top encoded features by |correlation| with Churn",
+        "data": "[{\"feature\": \"Contract_Month-to-month\", \"corr_with_churn\": 0.4051}, {\"feature\": \"tenure\", \"corr_with_churn\": -0.3522}, {\"feature\": \"OnlineSecurity_No\", \"corr_with_churn\": 0.3426}, {\"feature\": \"TechSupport_No\", \"corr_with_churn\": 0.3373}, {\"feature\": \"InternetService_Fiber_optic\", \"corr_with_churn\": 0.308}, {\"feature\": \"Contract_Two_year\", \"corr_with_churn\": -0.3023}, {\"feature\": \"PaymentMethod_Electronic_check\", \"corr_with_churn\": 0.3019}, {\"feature\": \"OnlineBackup_No\", \"corr_with_churn\": 0.268}, {\"feature\": \"DeviceProtection_No\", \"corr_with_churn\": 0.2525}, {\"feature\": \"InternetService_No\", \"corr_with_churn\": -0.2279}, {\"feature\": \"DeviceProtection_No_internet_service\", \"corr_with_churn\": -0.2279}, {\"feature\": \"OnlineBackup_No_internet_service\", \"corr_with_churn\": -0.2279}]",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-3796-7e85-8eb2-c246ea8b6d58"
+      },
+      {
+        "id": "2665d130-c8ff-4306-8e96-8f59af1af463",
+        "created": "2026-12-09T08:40:03.417554Z",
+        "updated": "2026-12-09T09:10:06.024060Z",
+        "key": "churn-dtypes",
+        "latest_id": "8244fd08-1d2d-461c-a6fb-6487d07fb9f8",
+        "type": "table",
+        "description": "Column data types",
+        "data": "[{\"column\": \"customerID\", \"dtype\": \"str\", \"unique_values\": 7043, \"example\": \"7590-VHVEG\"}, {\"column\": \"gender\", \"dtype\": \"str\", \"unique_values\": 2, \"example\": \"Female\"}, {\"column\": \"SeniorCitizen\", \"dtype\": \"str\", \"unique_values\": 2, \"example\": \"No\"}, {\"column\": \"Partner\", \"dtype\": \"str\", \"unique_values\": 2, \"example\": \"Yes\"}, {\"column\": \"Dependents\", \"dtype\": \"str\", \"unique_values\": 2, \"example\": \"No\"}, {\"column\": \"tenure\", \"dtype\": \"int64\", \"unique_values\": 73, \"example\": \"1\"}, {\"column\": \"PhoneService\", \"dtype\": \"str\", \"unique_values\": 2, \"example\": \"No\"}, {\"column\": \"MultipleLines\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"No phone service\"}, {\"column\": \"InternetService\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"DSL\"}, {\"column\": \"OnlineSecurity\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"No\"}, {\"column\": \"OnlineBackup\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"Yes\"}, {\"column\": \"DeviceProtection\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"No\"}, {\"column\": \"TechSupport\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"No\"}, {\"column\": \"StreamingTV\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"No\"}, {\"column\": \"StreamingMovies\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"No\"}, {\"column\": \"Contract\", \"dtype\": \"str\", \"unique_values\": 3, \"example\": \"Month-to-month\"}, {\"column\": \"PaperlessBilling\", \"dtype\": \"str\", \"unique_values\": 2, \"example\": \"Yes\"}, {\"column\": \"PaymentMethod\", \"dtype\": \"str\", \"unique_values\": 4, \"example\": \"Electronic check\"}, {\"column\": \"MonthlyCharges\", \"dtype\": \"float64\", \"unique_values\": 1585, \"example\": \"29.85\"}, {\"column\": \"TotalCharges\", \"dtype\": \"float64\", \"unique_values\": 6530, \"example\": \"29.85\"}, {\"column\": \"Churn\", \"dtype\": \"str\", \"unique_values\": 2, \"example\": \"No\"}]",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-307a-74d0-a66a-b7293517b9b5"
+      },
+      {
+        "id": "b929fae0-23ec-4df8-9dee-88a101794dd1",
+        "created": "2026-12-09T08:40:09.399050Z",
+        "updated": "2026-12-09T09:10:11.873317Z",
+        "key": "churn-feature-importance",
+        "latest_id": "6842ce15-7cd4-4715-86e6-62c4ff262c77",
+        "type": "table",
+        "description": "Random forest importance + mutual information",
+        "data": "[{\"feature\": \"TotalCharges\", \"rf_importance\": 0.1551, \"mutual_info\": 0.044}, {\"feature\": \"tenure\", \"rf_importance\": 0.1359, \"mutual_info\": 0.0728}, {\"feature\": \"MonthlyCharges\", \"rf_importance\": 0.1351, \"mutual_info\": 0.0468}, {\"feature\": \"Contract_Month-to-month\", \"rf_importance\": 0.0844, \"mutual_info\": 0.0887}, {\"feature\": \"TechSupport_No\", \"rf_importance\": 0.0359, \"mutual_info\": 0.0609}, {\"feature\": \"Contract_Two_year\", \"rf_importance\": 0.0353, \"mutual_info\": 0.0545}, {\"feature\": \"OnlineSecurity_No\", \"rf_importance\": 0.0302, \"mutual_info\": 0.0638}, {\"feature\": \"gender\", \"rf_importance\": 0.0253, \"mutual_info\": 0.003}, {\"feature\": \"PaymentMethod_Electronic_check\", \"rf_importance\": 0.0253, \"mutual_info\": 0.043}, {\"feature\": \"InternetService_Fiber_optic\", \"rf_importance\": 0.0251, \"mutual_info\": 0.0498}, {\"feature\": \"PaperlessBilling\", \"rf_importance\": 0.0237, \"mutual_info\": 0.0182}, {\"feature\": \"Partner\", \"rf_importance\": 0.0211, \"mutual_info\": 0.0048}, {\"feature\": \"Dependents\", \"rf_importance\": 0.0185, \"mutual_info\": 0.0063}, {\"feature\": \"SeniorCitizen\", \"rf_importance\": 0.0171, \"mutual_info\": 0.0089}, {\"feature\": \"Contract_One_year\", \"rf_importance\": 0.0159, \"mutual_info\": 0.0221}]",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-3796-7e85-8eb2-c246ea8b6d58"
+      },
+      {
+        "id": "a60f5d48-90f7-447f-a8c2-707b4c93dfc7",
+        "created": "2026-12-09T08:40:04.242059Z",
+        "updated": "2026-12-09T09:10:06.927704Z",
+        "key": "churn-missing-values",
+        "latest_id": "e970fa1e-e6ba-4c17-99b7-f8e98f0ca621",
+        "type": "table",
+        "description": "Missing values before imputation. Imputed: {'TotalCharges': {'strategy': 'median', 'fill_value': 1397.475, 'rows_filled': 11}}",
+        "data": "[{\"column\": \"TotalCharges\", \"missing_count\": 11, \"missing_pct\": 0.156}, {\"column\": \"Churn\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"Contract\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"Dependents\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"DeviceProtection\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"InternetService\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"MonthlyCharges\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"MultipleLines\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"OnlineBackup\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"OnlineSecurity\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"PaperlessBilling\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"Partner\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"PaymentMethod\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"PhoneService\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"SeniorCitizen\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"StreamingMovies\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"StreamingTV\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"TechSupport\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"customerID\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"gender\", \"missing_count\": 0, \"missing_pct\": 0.0}, {\"column\": \"tenure\", \"missing_count\": 0, \"missing_pct\": 0.0}]",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-307a-74d0-a66a-b7293517b9b5"
+      },
+      {
+        "id": "4db99bc4-71af-4870-a403-f0fd0c5cdd30",
+        "created": "2026-12-09T08:40:15.339021Z",
+        "updated": "2026-12-09T09:10:17.963798Z",
+        "key": "churn-model-metrics",
+        "latest_id": "be8cdaef-9b83-4e93-87ac-dff99c4c0856",
+        "type": "table",
+        "description": "Churn classifiers: 5-fold CV + hold-out test metrics",
+        "data": "[{\"model\": \"gradient_boosting\", \"cv_roc_auc_mean\": 0.8477, \"cv_roc_auc_std\": 0.0122, \"test_accuracy\": 0.8062, \"test_precision\": 0.6735, \"test_recall\": 0.5241, \"test_f1\": 0.5895, \"test_roc_auc\": 0.8434}, {\"model\": \"logistic_regression\", \"cv_roc_auc_mean\": 0.846, \"cv_roc_auc_std\": 0.0124, \"test_accuracy\": 0.7395, \"test_precision\": 0.506, \"test_recall\": 0.7834, \"test_f1\": 0.6149, \"test_roc_auc\": 0.8411}, {\"model\": \"random_forest\", \"cv_roc_auc_mean\": 0.8411, \"cv_roc_auc_std\": 0.0093, \"test_accuracy\": 0.763, \"test_precision\": 0.5383, \"test_recall\": 0.7513, \"test_f1\": 0.6272, \"test_roc_auc\": 0.8381}]",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-4981-7c8b-bdde-53d220d01666"
+      },
+      {
+        "id": "4841d80b-7f9f-44f6-a6a8-32e2fc8709c5",
+        "created": "2026-12-09T08:40:04.625200Z",
+        "updated": "2026-12-09T09:10:07.293279Z",
+        "key": "churn-normalization",
+        "latest_id": "28063703-a24b-4405-bcda-91e065386f6b",
+        "type": "table",
+        "description": "Min-max normalization of numeric features",
+        "data": "[{\"feature\": \"tenure\", \"orig_min\": 0.0, \"orig_max\": 72.0, \"orig_mean\": 32.3711, \"scaled_min\": 0.0, \"scaled_max\": 1.0, \"scaled_mean\": 0.4496}, {\"feature\": \"MonthlyCharges\", \"orig_min\": 18.25, \"orig_max\": 118.75, \"orig_mean\": 64.7617, \"scaled_min\": 0.0, \"scaled_max\": 1.0, \"scaled_mean\": 0.4628}, {\"feature\": \"TotalCharges\", \"orig_min\": 18.8, \"orig_max\": 8684.8, \"orig_mean\": 2281.9169, \"scaled_min\": 0.0, \"scaled_max\": 1.0, \"scaled_mean\": 0.2611}]",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-307a-74d0-a66a-b7293517b9b5"
+      },
+      {
+        "id": "c2112506-0af2-473e-b6d9-e729cae73154",
+        "created": "2026-12-09T08:40:15.757455Z",
+        "updated": "2026-12-09T09:10:18.541981Z",
+        "key": "churn-run-report",
+        "latest_id": "c9a1a8e1-555d-447a-87cc-ec01b2c1621b",
+        "type": "markdown",
+        "description": "Summary of the latest pipeline run",
+        "data": "# Telecom churn pipeline run `pumpkin-otter`\n\n| metric | value |\n|---|---|\n| run_dir | outputs/run_20261209_144005 |\n| duration_s | 13.14 |\n| rows | 7043 |\n| columns | 21 |\n| duplicate_ids | 0 |\n| churn_rate_pct | 26.54 |\n| missing_cells_before | 11 |\n| missing_cells_after | 0 |\n| eda_charts | 9 |\n| total_charts | 11 |\n| top_categorical_driver | Contract |\n| top_important_feature | TotalCharges |\n| best_model | gradient_boosting |\n| cv_roc_auc_mean | 0.8477 |\n| test_roc_auc | 0.8434 |\n| test_recall | 0.5241 |\n| test_f1 | 0.5895 |\n\n**Charts saved locally:**\n\n- `uni_01_churn_distribution.png`\n- `uni_02_numeric_histograms.png`\n- `uni_03_categorical_counts.png`\n- `bi_01_numeric_vs_churn_boxplots.png`\n- `bi_02_churn_rate_by_category.png`\n- `bi_03_tenure_vs_charges_scatter.png`\n- `bi_04_numeric_correlation_heatmap.png`\n- `bi_05_cramers_v.png`\n- `fi_01_feature_importance.png`\n- `model_01_roc_curves.png`\n- `model_02_confusion_matrix.png`",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-61c5-7ced-8f7b-2b9fd256d0ff"
+      },
+      {
+        "id": "17b8f481-3466-4b2a-b246-547d8ef67ceb",
+        "created": "2026-12-09T08:40:03.830943Z",
+        "updated": "2026-12-09T09:10:06.520100Z",
+        "key": "churn-summary-stats",
+        "latest_id": "4bc7eb2c-2d22-4f40-abf3-edef9c075ba9",
+        "type": "table",
+        "description": "Numeric summary statistics",
+        "data": "[{\"feature\": \"tenure\", \"count\": 7043, \"mean\": 32.371, \"std\": 24.559, \"min\": 0.0, \"25%\": 9.0, \"50%\": 29.0, \"75%\": 55.0, \"max\": 72.0, \"skew\": 0.24, \"kurtosis\": -1.387}, {\"feature\": \"MonthlyCharges\", \"count\": 7043, \"mean\": 64.762, \"std\": 30.09, \"min\": 18.25, \"25%\": 35.5, \"50%\": 70.35, \"75%\": 89.85, \"max\": 118.75, \"skew\": -0.221, \"kurtosis\": -1.257}, {\"feature\": \"TotalCharges\", \"count\": 7032, \"mean\": 2283.3, \"std\": 2266.771, \"min\": 18.8, \"25%\": 401.45, \"50%\": 1397.475, \"75%\": 3794.738, \"max\": 8684.8, \"skew\": 0.962, \"kurtosis\": -0.232}]",
+        "metadata_": null,
+        "flow_run_id": "06b1913c-bf3f-74a7-8000-4e40bbfc440c",
+        "task_run_id": "01a25a11-307a-74d0-a66a-b7293517b9b5"
+      }
+    ]
+  }
+}

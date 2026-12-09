@@ -1,0 +1,13 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Generated runtime logs & large raw/run artifacts (keep outputs/run_history.csv)
+logs/
+outputs/run_*/
+data/raw/*.csv
+data/processed/*.csv
+models/*.joblib
+.env

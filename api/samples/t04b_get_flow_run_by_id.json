@@ -1,0 +1,106 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "{PREFECT_API_URL}/flow_runs/06b191ae-4468-7683-8000-5d332537023c",
+    "headers": {
+      "Authorization": "Bearer pnu_xb...fNYO"
+    }
+  },
+  "response": {
+    "status_code": 200,
+    "elapsed_ms": 483,
+    "body": {
+      "id": "06b191ae-4468-7683-8000-5d332537023c",
+      "created": "2026-12-09T09:09:56.278186Z",
+      "updated": "2026-12-09T09:09:56.278189Z",
+      "name": "refreshing-wrasse",
+      "flow_id": "55eaf505-672e-44ac-9774-535f2380178f",
+      "flow_name": "telecom-churn-pipeline",
+      "flow_version": null,
+      "state_id": "06b191ae-4468-76b8-8000-657096cca13e",
+      "deployment_id": "39f05648-bb74-40dc-938b-c039c0c7cf81",
+      "deployment_version_id": "06b1913c-bbe1-7bba-8000-644698ec478e",
+      "deployment_version_info": {
+        "type": "prefect:simple",
+        "version": "1.0.0"
+      },
+      "deployment_version": "1.0.0",
+      "work_queue_id": null,
+      "work_queue_name": null,
+      "parameters": {},
+      "idempotency_key": "scheduled 39f05648-bb74-40dc-938b-c039c0c7cf81 605fcaf3-c871-41eb-bf6c-99a4099137f6 2026-12-09 11:10:00+00:00",
+      "context": {},
+      "empirical_policy": {
+        "max_retries": 0,
+        "retry_delay_seconds": 0.0,
+        "retries": null,
+        "retry_delay": null,
+        "pause_keys": [],
+        "resuming": false,
+        "retry_type": null
+      },
+      "tags": [
+        "auto-scheduled",
+        "telecom",
+        "churn",
+        "dataops",
+        "assignment-1"
+      ],
+      "labels": {
+        "prefect.flow.id": "55eaf505-672e-44ac-9774-535f2380178f",
+        "prefect.deployment.id": "39f05648-bb74-40dc-938b-c039c0c7cf81"
+      },
+      "parent_task_run_id": null,
+      "state_type": "SCHEDULED",
+      "state_name": "Scheduled",
+      "run_count": 0,
+      "expected_start_time": "2026-12-09T11:10:00Z",
+      "next_scheduled_start_time": "2026-12-09T11:10:00Z",
+      "start_time": null,
+      "end_time": null,
+      "total_run_time": 0.0,
+      "estimated_run_time": 0.0,
+      "estimated_start_time_delta": 0.0,
+      "auto_scheduled": true,
+      "infrastructure_document_id": null,
+      "infrastructure_pid": null,
+      "created_by": {
+        "id": "605fcaf3-c871-41eb-bf6c-99a4099137f6",
+        "type": "SCHEDULE",
+        "display_value": "_InternalCronSchedule"
+      },
+      "work_pool_id": null,
+      "work_pool_name": null,
+      "state": {
+        "id": "06b191ae-4468-76b8-8000-657096cca13e",
+        "type": "SCHEDULED",
+        "name": "Scheduled",
+        "timestamp": "2026-12-09T09:09:56.275504Z",
+        "message": "Flow run scheduled",
+        "data": null,
+        "state_details": {
+          "flow_run_id": null,
+          "task_run_id": null,
+          "child_flow_run_id": null,
+          "scheduled_time": "2026-12-09T11:10:00Z",
+          "cache_key": null,
+          "cache_expiration": null,
+          "deferred": null,
+          "untrackable_result": false,
+          "pause_timeout": null,
+          "pause_reschedule": false,
+          "pause_key": null,
+          "run_input_keyset": null,
+          "refresh_cache": null,
+          "retriable": null,
+          "transition_id": null,
+          "task_parameters_id": null,
+          "traceparent": null,
+          "deployment_concurrency_lease_id": null,
+          "failure_code": null
+        }
+      },
+      "job_variables": {}
+    }
+  }
+}
